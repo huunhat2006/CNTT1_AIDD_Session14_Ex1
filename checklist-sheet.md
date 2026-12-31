@@ -1,6 +1,6 @@
 # Bài 1: Đọc diff PR 1 theo checklist năm mục
 
-- Họ tên: Dinh Thanh
+- Họ tên: Trần Hữu Nhật
 - Lớp: CNTT1
 
 Mức AI: AI-0 (tự đọc, không hỏi AI). Bài này chỉ đọc và viết, không cần dựng repo.
